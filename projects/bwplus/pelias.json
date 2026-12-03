@@ -33,7 +33,7 @@
     },
     "openstreetmap": {
       "download": [
-        { "sourceURL": "https://download.geofabrik.de/special/bawueplus-latest.osm.pbf" }
+        { "sourceURL": "https://osm-internal.download.geofabrik.de/special/bawueplus-latest-internal.osm.pbf" }
       ],
       "leveldbpath": "/tmp",
       "datapath": "/data/openstreetmap",
