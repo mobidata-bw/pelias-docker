@@ -33,12 +33,12 @@
     },
     "openstreetmap": {
       "download": [
-        { "sourceURL": "https://osm-internal.download.geofabrik.de/special/bawueplus-latest-internal.osm.pbf" }
+        { "sourceURL": "https://osm-internal.download.geofabrik.de/special/bawueplus/bawueplus-261208-internal.osm.pbf" }
       ],
       "leveldbpath": "/tmp",
       "datapath": "/data/openstreetmap",
       "import": [{
-        "filename": "bawueplus-latest.osm.pbf"
+        "filename": "bawueplus-261208-internal.osm.pbf"
       }]
     },
     "openaddresses": {
